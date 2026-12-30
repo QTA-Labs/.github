@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and use cases
+    url: https://github.com/QTA-Labs/qta-studio/discussions
+    about: Discuss a public example or a workflow.
