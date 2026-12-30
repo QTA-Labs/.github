@@ -2,7 +2,7 @@
 
 **Explore how a quantum circuit changes when it runs on a different qubit layout.** We build local tools for Qiskit developers to compare routing choices and verify that the compiled circuit preserves the input operation.
 
-[**Open the routing explorer →**](https://qta-labs.github.io/qta-studio/) · [Run locally](https://github.com/QTA-Labs/qta-studio#local-compilation) · [Roadmap](https://github.com/QTA-Labs/.github/blob/main/ROADMAP.md) · [Ask a question](https://github.com/QTA-Labs/qta-studio/discussions)
+[**Open the routing explorer →**](https://qta-labs.github.io/qta-studio/) · [Run locally](https://github.com/QTA-Labs/qta-studio#local-compilation) · [Roadmap](https://github.com/orgs/QTA-Labs/projects/1/views/2) · [Ask a question](https://github.com/QTA-Labs/qta-studio/discussions)
 
 ## Try a 30-second experiment
 

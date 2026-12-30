@@ -1,5 +1,7 @@
 # Public roadmap
 
+[Track tasks on the public board](https://github.com/orgs/QTA-Labs/projects/1/views/2).
+
 | Stage | Goal | Completion check |
 | --- | --- | --- |
 | Available | Compare routing on a line and a ring | Open the [Studio demo](https://qta-labs.github.io/qta-studio/), choose a seed and export JSON. |
